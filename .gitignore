@@ -1,0 +1,10 @@
+.env
+# Ignore credentials
+*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
